@@ -39,7 +39,7 @@ Layer Lock is coming! https://github.com/ecstatic-morse/zmk/blob/molock/docs/doc
 XXX           K00            K01           K02           K03           K04                  K05           K06           K07           K08           K09           XXX           \
 XXX           K10            K11           K12           K13           K14                  K15           K16           K17           K18           K19           XXX           \
 XXX           K20            K21           K22           K23           K24                  K25           K26           K27           K28           K29           XXX           \
-                                           K32           K33           K34                  K35           K36           K37
+                                 &td_esc_media           K33           K34                  K35           K36           K37
 
 #define MIRYOKU_LAYERMAPPING_TAP( \
      K00, K01, K02, K03, K04,      K05, K06, K07, K08, K09, \
@@ -71,7 +71,7 @@ XXX           K20           &kp BSPC      &kp ENTER     K23           K24       
 ) \
 XXX         &kp RC(RS(TAB)) &kp LA(LEFT)  &kp LA(RIGHT) &kp LC(TAB)   K04                 &kp LC(Y)     &kp LC(V)     &kp LC(C)     &kp LC(X)     &kp LC(Z)     XXX           \
 XXX           K10           K11           K12           K13           K14                 &kp LC(A)     K16           K17           K18           K19           XXX           \
-XXX           K20           &kp BSPC      &kp ENTER     K23           K24                 &kp LC(LA(G)) K26           K27           K28           K29           XXX           \
+XXX           K20           &kp BSPC      &kp ENTER     K23           K24                 &kp PSCRN     K26           K27           K28           K29           XXX           \
                                           K32           K33           K34                 K35           K36           K37
 
 #define MIRYOKU_LAYERMAPPING_MEDIA( \
@@ -94,7 +94,7 @@ XXX           K20           K21           K22           K23           K24       
 XXX           K00           K01           K02           K03           K04                 &kp LG(TAB)   &kp LC(LG(LEFT)) &kp LC(LG(F4)) &kp LC(LG(D)) &kp LC(LG(RIGHT))           XXX           \
 XXX           K10           K11           K12           K13           K14                 K15           K16              K17            K18           K19                         XXX           \
 XXX           K20           K21           K22           K23           K24                 K25           K26              K27            K28           K29                         XXX           \
-                                          K32           K33           K34                 K35           K36              K37
+                               &td_dot_unlock           K33           K34                 K35           K36              K37
 					      
 #define MIRYOKU_LAYERMAPPING_SYM( \
      K00, K01, K02, K03, K04,      K05, K06, K07, K08, K09, \
