@@ -14,6 +14,27 @@
 #include <dt-bindings/zmk/pointing.h>
 
 / {
+  behaviors {
+    // Dan: tap-dance wrappers for K32 (base left inner thumb key).
+    // td_esc_media: 1 tap = Esc, hold = Media layer (preserves U_LT(U_MEDIA, ESC)),
+    //   2 taps = &tog U_NUM -> locks the Num layer on.
+    // td_dot_unlock: 1 tap = DOT (preserves Num-layer K32),
+    //   2 taps = &tog U_NUM -> unlocks Num and returns to base.
+    // Requires CONFIG_ZMK_EXPERIMENTAL=y (tap-dance) in config/corne.conf.
+    td_esc_media: td_esc_media {
+      compatible = "zmk,behavior-tap-dance";
+      #binding-cells = <0>;
+      tapping-term-ms = <200>;
+      bindings = <&lt U_MEDIA ESC>, <&tog U_NUM>;
+    };
+    td_dot_unlock: td_dot_unlock {
+      compatible = "zmk,behavior-tap-dance";
+      #binding-cells = <0>;
+      tapping-term-ms = <200>;
+      bindings = <&kp DOT>, <&tog U_NUM>;
+    };
+  };
+
   keymap {
     compatible = "zmk,keymap";
 #define MIRYOKU_X(LAYER, STRING) \
